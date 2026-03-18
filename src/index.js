@@ -10,6 +10,6 @@
 
 export default {
 	async fetch(request, env, ctx) {
-		return new Response('Hello Local!');
+		return new Response('Hello Whatever I want!');
 	},
 };
